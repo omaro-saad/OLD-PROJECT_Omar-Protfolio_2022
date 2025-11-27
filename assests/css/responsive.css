@@ -1,0 +1,152 @@
+@media screen and (max-width:900px)
+{
+    /* GENERAL */
+    .container
+    {
+        width: 90%;
+    }
+
+    .float-info
+    {
+        width: 90%;
+        margin: auto;
+    }
+
+    /* HEADER */
+    header
+    {
+        width: max-content;
+        padding: 0 20px 0 0;
+        position: fixed;
+        height: 60px;
+        display: inline-block;
+    }
+    /* HOME */
+    .home-body
+    {
+        width: 100%;
+    }
+    .home-info  .home-btn
+    {
+        width: 40%;
+    }
+    .home-end-content
+    {
+        width: 30%;
+    }
+    /* ABOUT */
+    .about
+    {
+        text-align: center;
+    }
+    .about_info
+    {
+        display: block;
+        width: 100%;
+        margin: 100px 0 0 0;
+    }
+    .about-info-res
+    {
+        margin: 20px auto;
+        width: 100%;
+        text-align: center;
+    }
+    .about-info > .box-info > .boxes
+    {
+        margin: 20px auto;
+    }
+    .about-info > .box-info > .boxes.mg
+    {
+        margin: 20px 5%;
+    }
+    .about-info > .box-info > .boxes > .box-title
+    {
+        font-size: 15px;
+    }
+    .about-info > .box-info > .boxes > .box-desc
+    {
+        font-size: 10px;
+    }
+    /*__*/
+    .about-info-desc
+    {
+        text-align: left;
+    }
+    .about-info-btn
+    {
+        text-align: left;
+    }
+
+    /* EXPERINECE */
+    .exper-title-s
+    {
+        width: 100%;
+        margin: 200px auto 50px auto;
+    }
+    .exper-title-s > .l-exper
+    {
+        font-size: 17px;
+    }
+
+    /*__*/
+
+    .exper-info
+    {
+        margin: 100px 0;
+        grid-template-columns: repeat(1,1fr);
+        row-gap: 10px;
+    }
+    .exper-box:hover
+    {
+        margin-top: 1px;
+    }
+
+    /* OFFER */
+
+    .offer-box
+    {
+        display: block;
+        margin: auto;
+        width: 80%;
+    }
+    .offer-box.mg
+    {
+        margin: 20px auto;
+    }
+    .offer-content > .boxes
+    {
+        width: 100%;
+        margin: 110px auto;
+    }
+
+    /* WORK */
+
+    .work-boxes
+    {
+        display: block;
+        margin: 20px auto;
+        width: 90%;
+    }
+
+    .work_box_title
+    {
+        font-size: 20px;
+    }
+
+    /* FOOTER */
+    footer
+    {
+        margin: 1500px 0 0 0;
+        height: 120vh;
+    }
+    .contact-box
+    {
+        width: 100%;
+        display: block;
+    }
+    .contact-box.mg
+    {
+        margin: 0 auto;
+    }
+
+}
